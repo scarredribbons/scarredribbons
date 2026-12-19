@@ -6,4 +6,8 @@
 <br><br>
 
 <!-- Top Decorative Divider -->
-<sub>$\color{#9c6b84}{\textsf{─── ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. ───}}$</sub>
+<sub>
+
+$\color{#9c6b84}{\text{─── } \cdot \text{ } \star \text{ : * } \cdot \text{ * : } \star \text{ } \cdot \text{ ───}}$
+
+<sub>

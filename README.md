@@ -1,7 +1,7 @@
-
+<div align="center"
 
 <!--
-**scarredribbons/scarredribbons** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="Capture%20(2).jpg" width="550" alt="Rusk Profile Banner" />
 
 Here are some ideas to get you started:
 

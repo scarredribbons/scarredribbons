@@ -39,4 +39,4 @@ $\color{#9c6b84}{\text{─── } \cdot \text{ } \star \text{ : * } \cdot \text
  <br><br>
 
  <!-- Rose-Gold & Plum Visitor Counter -->
- <img src="https://komarev.com/ghpvc/?username=scarredribbons&color=e8a87c&label=visitors&style=flat-square" alt="visitor badge" />
+ <img src="https://komarev.com/ghpvc/?username=scarredribbons&color=e8a87c&label=subjects&style=flat-square" alt="visitor badge" />

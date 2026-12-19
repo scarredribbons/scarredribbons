@@ -30,3 +30,8 @@ $\color{#9c6b84}{\text{─── } \cdot \text{ } \star \text{ : * } \cdot \text
  [✎ **sign my atabook**](https://gayfeelings.atabook.org/)
 
 </sub>
+
+<br><br>
+
+<!-- Bottom Decorative Divider -->
+<sub>─── ･ ｡ﾟ☆: &#42;.☽ .&#42; :☆ﾟ. ───</sub>

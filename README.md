@@ -11,3 +11,10 @@
 $\color{#9c6b84}{\text{─── } \cdot \text{ } \star \text{ : * } \cdot \text{ * : } \star \text{ } \cdot \text{ ───}}$
 
 <sub>
+
+<br><br>
+
+<!-- Colored Bio Line -->
+<sub>
+ $\color{#f3c6a5}{\textbf{\textsf{RUSK}}} \quad \color{#9c6b84}{\textsf{✦}} \quad \color{#e8a87c}{\textit{\textsf{pansexual / nonbinary}}} \quad \color{#9c6b84}{\textsf{✦}} \quad \color{#f3c6a5}{\textbf{\textsf{15}}} \quad \color{#9c6b84}{\textsf{✦}} \quad \color{#e8a87c}{\textit{\textsf{intp}}}$
+  </sub>

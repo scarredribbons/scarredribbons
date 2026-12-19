@@ -35,3 +35,10 @@ $\color{#9c6b84}{\text{─── } \cdot \text{ } \star \text{ : * } \cdot \text
 
 <!-- Bottom Decorative Divider -->
 <sub>─── ･ ｡ﾟ☆: &#42;.☽ .&#42; :☆ﾟ. ───</sub>
+
+ <br><br>
+
+ <!-- Rose-Gold & Plum Visitor Counter -->
+ <img src="https://laobi.icu" alt="visitor badge" />
+
+</div>

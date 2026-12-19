@@ -24,9 +24,6 @@ $\color{#9c6b84}{\text{─── } \cdot \text{ } \star \text{ : * } \cdot \text
 <br><br>
 
 <!-- Clickable Atabook Link -->
-
 <sub>
-
  <a href="https://atabook.org">$\color{#f3c6a5}{\textbf{\textsf{✎ sign my atabook}}}$</a>
-
-  </sub>
+ </sub>

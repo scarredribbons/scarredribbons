@@ -1,5 +1,7 @@
 <div align="center"
 
+ hey so.. this is a wip..
+
  <!-- Main Graphic Banner -->
 <img src="banner.jpg" width="550" alt="Rusk Profile Banner" />
 

@@ -20,4 +20,4 @@
 <br><br>
 
  <!-- Rose-Gold & Plum Visitor Counter -->
- <img src="https://komarev.com/ghpvc/?username=scarredribbons&color=829f28&label=🎵&style=flat-square" alt="visitor badge" />
+ <img src="https://komarev.com/ghpvc/?username=scarredribbons&color=829f89&label=🎵&style=flat-square" alt="visitor badge" />

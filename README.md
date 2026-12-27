@@ -3,33 +3,17 @@
  wip
 
  <!-- Main Graphic Banner -->
-<img src="banner.jpg" width="550" alt="Rusk Profile Banner" />
+<p align="center">
 
-<br><br>
+ <img src="banner.png" alt="Hatsune Miku sunflower banner" width="100%" />
 
-<!-- Top Decorative Divider -->
-<sub>
-
-$\color{#9c6b84}{\text{─── } \cdot \text{ } \star \text{ : * } \cdot \text{ * : } \star \text{ } \cdot \text{ ───}}$
-
-<sub>
-
-<br><br>
-
-<!-- Colored Bio Line -->
-<sub>
- 
- $\color{#f3c6a5}{\textbf{\textsf{RUSK}}} \quad \color{#9c6b84}{\textsf{✦}} \quad \color{#e8a87c}{\textit{\textsf{pansexual / nonbinary}}} \quad \color{#9c6b84}{\textsf{✦}} \quad \color{#f3c6a5}{\textbf{\textsf{15}}} \quad \color{#9c6b84}{\textsf{✦}} \quad \color{#e8a87c}{\textit{\textsf{intp}}}$
-
-  </sub>
-
-<br><br>
+</p>
 
 <!-- Clickable Atabook Link -->
 
 <sub>
  
- [✎ **sign my atabook**](https://gayfeelings.atabook.org/)
+ [ **ata**](https://gayfeelings.atabook.org/)
 
 </sub>
 

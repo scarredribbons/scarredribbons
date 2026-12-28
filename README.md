@@ -3,8 +3,6 @@
 wip
 
 
-<br clear="left"/>
-
 <!-- Clickable Atabook Link -->
 
 <sub>

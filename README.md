@@ -1,7 +1,9 @@
-<img align="left" width="150" src=miku.jpg alt="description">
+<img align="left" width="220" src="your-file-name.png" alt="Hatsune Miku">
 
 wip
 
+
+<br clear="left"/>
 
 <!-- Clickable Atabook Link -->
 

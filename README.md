@@ -1,4 +1,4 @@
-<img align="left" width="150" src=miku.png alt="description">
+<img align="left" width="150" src=miku.jpg alt="description">
 
 Your text goes right here! It will automatically sit next to the image on the right side.
 

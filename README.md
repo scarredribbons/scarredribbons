@@ -1,4 +1,4 @@
-<img align="left" width="220" src="your-file-name.png" alt="Hatsune Miku">
+<img align="left" width="220" src=miku.jpg alt="Hatsune Miku">
 
 wip
 

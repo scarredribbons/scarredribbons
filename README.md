@@ -1,13 +1,7 @@
-<div align="center"
+<img align="left" width="150" src=miku.png alt="description">
 
- wip
+Your text goes right here! It will automatically sit next to the image on the right side.
 
- <!-- Main Graphic Banner -->
-<p align="center">
-
- <img src="banner.png" alt="Hatsune Miku sunflower banner" width="100%" />
-
-</p>
 
 <!-- Clickable Atabook Link -->
 

@@ -1,6 +1,8 @@
-<img align="left" width="220" src=miku.jpg alt="Hatsune Miku">
+<div align="center">
+ 
+ <img src="pusheen.jpg" width="300" alt="Pusheen riding a scooter" />
 
-wip
+
 
 
 <!-- Clickable Atabook Link -->
@@ -14,4 +16,4 @@ wip
 <br><br>
 
  <!-- Rose-Gold & Plum Visitor Counter -->
- <img src="https://komarev.com/ghpvc/?username=scarredribbons&color=829f89&label=🎵&style=flat-square" alt="visitor badge" />
+ <img src="https://komarev.com/ghpvc/?username=scarredribbons&color=000000&label=(˶>⩊<˶)&style=flat-square" alt="visitor badge" />
